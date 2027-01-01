@@ -5,7 +5,7 @@
 <path d="M343 34v80m314-80v80M40 144h920" stroke="#37344c" stroke-width="2"/>
 <text x="186" y="76" text-anchor="middle" font-size="54" font-weight="bold" fill="#bf9aff">11</text>
 <text x="186" y="111" text-anchor="middle" font-size="23">Public repos</text>
-<text x="500" y="76" text-anchor="middle" font-size="54" font-weight="bold" fill="#ffad88">23</text>
+<text x="500" y="76" text-anchor="middle" font-size="54" font-weight="bold" fill="#ffad88">24</text>
 <text x="500" y="111" text-anchor="middle" font-size="23">Commits</text>
 <text x="814" y="76" text-anchor="middle" font-size="54" font-weight="bold" fill="#64dfc8">9</text>
 <text x="814" y="111" text-anchor="middle" font-size="23">Languages</text>
