@@ -1,16 +1,37 @@
-# Hi, I'm Aman Rawat 👋
+<h1 align="center">Aman Rawat</h1>
 
-I build web products, AI-assisted tools, and esports utilities. I enjoy turning practical problems into clear, usable software.
+<p align="center">
+  Full-stack developer building browser apps and tools for esports organizers.
+</p>
 
-## Featured projects
+<p align="center">
+  <a href="https://convertly.wenspire.tech"><strong>Try Convertly ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/amanrawat162006-eng?tab=repositories">All repositories</a>
+</p>
 
-- [BISsetu](https://github.com/amanrawat162006-eng/bis-setu) — an AI assistant concept for navigating Indian Standards and product-compliance information.
-- [EsportOS](https://github.com/amanrawat162006-eng/esportos-platform) — an esports event platform for players, teams, and organizers.
-- [Esports Standings Generator](https://github.com/amanrawat162006-eng/esports-standings-generator) — import match results, rank teams, and export branded standings graphics.
-- [KET Tournament Leaderboard](https://github.com/amanrawat162006-eng/ket-tournament-leaderboard) — a leaderboard and broadcast graphics studio for esports events.
-- [Nocture](https://github.com/amanrawat162006-eng/nocture-ecommerce) — a full-stack e-commerce storefront prototype.
-- [Zapboard](https://github.com/amanrawat162006-eng/zapboard-ai-marketing) — a prototype workspace for planning marketing campaigns with AI-assisted creative.
+## Apps that keep your data local
 
-## Tools I work with
+**[Convertly](https://github.com/amanrawat162006-eng/convertly)** lets you convert and compress files without uploading them. Drop in a batch of images, pick a format like WebP or AVIF, and download the results. Your browser does the work.
 
-React · TypeScript · Next.js · Node.js · Python · FastAPI · Supabase · MongoDB · Firebase
+**[SUPER CALENDAR](https://github.com/amanrawat162006-eng/super-calendar)** brings the look of SUPER MAIL to a standalone calendar. Switch between day, week, and month views. Events stay in your browser.
+
+## Esports tools
+
+| Stage | Project | What each tool does |
+| --- | --- | --- |
+| Registration | [EsportOS](https://github.com/amanrawat162006-eng/esportos-platform) | Brings event listings, team rosters, and registration forms together. |
+| Match day | [KET Leaderboard Studio](https://github.com/amanrawat162006-eng/ket-tournament-leaderboard) | Ranks teams by Battle Royale scores and lets organizers customize the broadcast layout. |
+| Results | [Standings Generator](https://github.com/amanrawat162006-eng/esports-standings-generator) | Turns a CSV into a branded standings graphic that highlights qualifying teams. |
+
+## Other prototypes
+
+- **[BISsetu](https://github.com/amanrawat162006-eng/bis-setu)** — Explore Indian Standards and product compliance through an AI assistant.
+- **[Zapboard](https://github.com/amanrawat162006-eng/zapboard-ai-marketing)** — Plan marketing campaigns and draft creative material with Gemini.
+- **[Nocture](https://github.com/amanrawat162006-eng/nocture-ecommerce)** — An e-commerce storefront built with React, FastAPI, and MongoDB.
+
+## Tools I use
+
+**Frontend** &nbsp; `TypeScript` `React` `Next.js` `Tailwind CSS`  
+**Backend** &nbsp; `Node.js` `Express` `Python` `FastAPI`  
+**Data** &nbsp; `PostgreSQL` `Supabase` `Prisma` `MongoDB` `Firebase`
